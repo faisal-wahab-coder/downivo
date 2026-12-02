@@ -197,6 +197,10 @@ Search existing issues first. Do not include passwords, API keys, tokens, or per
 
 Please see [SECURITY.md](SECURITY.md). Do not open public issues for vulnerabilities that include exploit details.
 
+## Author
+
+Built by [Faisal Wahab](https://www.faisalwahab.com/), Senior Software Engineer and Tech Lead, Mobile and Smart TV. Project write-up: [Downivo on faisalwahab.com](https://www.faisalwahab.com/projects_details/downivo.html).
+
 ## License
 
 [MIT](LICENSE) © 2026 Faisal Wahab.
